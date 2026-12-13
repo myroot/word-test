@@ -127,11 +127,31 @@
     }
   };
 
+  // Populate unit dropdown dynamically from loaded words
+  const populateUnitSelect = (words) => {
+    const units = [...new Set(words.map(item => item.unit).filter(Boolean))];
+    unitSelect.innerHTML = '';
+
+    const allOption = document.createElement('option');
+    allOption.value = 'all';
+    allOption.textContent = `📚 전체 단원 (${words.length}개)`;
+    unitSelect.appendChild(allOption);
+
+    units.forEach(unit => {
+      const count = words.filter(item => item.unit === unit).length;
+      const option = document.createElement('option');
+      option.value = unit;
+      option.textContent = `📖 ${unit} (${count}개)`;
+      unitSelect.appendChild(option);
+    });
+  };
+
   // Load words from JSON
   fetch('words.json')
     .then(res => res.json())
     .then(data => {
       rawWordsData = data;
+      populateUnitSelect(rawWordsData);
       filterWordsByUnit();
       updateProgressUI();
       renderCurrentModeCard();
@@ -279,11 +299,12 @@
 
     for (let i = 0; i < currentTargetWord.length; i++) {
       const char = currentTargetWord[i];
-      if (char === ' ') {
-        // Space slot separator
-        const spaceDiv = document.createElement('div');
-        spaceDiv.className = 'letter-slot space-slot';
-        slotsContainer.appendChild(spaceDiv);
+      if (char === ' ' || char === '-') {
+        // Non-letter separator slot (space or hyphen)
+        const sepDiv = document.createElement('div');
+        sepDiv.className = 'letter-slot space-slot';
+        if (char === '-') sepDiv.textContent = '-';
+        slotsContainer.appendChild(sepDiv);
       } else {
         const slot = document.createElement('div');
         slot.className = 'letter-slot';
@@ -306,9 +327,14 @@
     }
   };
 
-  // Count non-space letters in target word
+  // Return target letters without spaces or hyphens
+  const getCleanTargetWord = () => {
+    return currentTargetWord.replace(/[\s-]/g, '');
+  };
+
+  // Count typeable letters in target word
   const getTargetLetterCount = () => {
-    return currentTargetWord.replace(/ /g, '').length;
+    return getCleanTargetWord().length;
   };
 
   // Handle letter typing
@@ -337,7 +363,7 @@
   // Handle Hint Button
   const handleHint = () => {
     if (isAnswerChecked) return;
-    const cleanTarget = currentTargetWord.replace(/ /g, '');
+    const cleanTarget = getCleanTargetWord();
     const currentPos = testInputChars.length;
     if (currentPos < cleanTarget.length) {
       handleTypeLetter(cleanTarget[currentPos]);
@@ -348,7 +374,7 @@
   const checkAnswer = () => {
     isAnswerChecked = true;
     const entered = testInputChars.join('');
-    const cleanTarget = currentTargetWord.replace(/ /g, '');
+    const cleanTarget = getCleanTargetWord();
 
     const currentItem = currentWords[currentIndex];
 
