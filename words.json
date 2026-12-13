@@ -1,205 +1,242 @@
 [
   {
     "id": 1,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "rule",
-    "kor": "규칙",
-    "pos": "n."
+    "unit": "Vocabulary - Part 1",
+    "eng": "remind",
+    "kor": "~을 생각나게 하다",
+    "pos": "v.",
+    "englishMeaning": "to cause someone to think of something"
   },
   {
     "id": 2,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "return",
-    "kor": "반납하다",
-    "pos": "v."
+    "unit": "Vocabulary - Part 1",
+    "eng": "furry",
+    "kor": "털로 덮인",
+    "pos": "adj.",
+    "englishMeaning": "covered with fur"
   },
   {
     "id": 3,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "medicine",
-    "kor": "약",
-    "pos": "n."
+    "unit": "Vocabulary - Part 1",
+    "eng": "seem",
+    "kor": "~인 것 같다",
+    "pos": "v.",
+    "englishMeaning": "to appear to be"
   },
   {
     "id": 4,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "tonight",
-    "kor": "오늘밤에",
-    "pos": "adv."
+    "unit": "Vocabulary - Part 1",
+    "eng": "trouble",
+    "kor": "문제, 골칫거리",
+    "pos": "n.",
+    "englishMeaning": "problems or difficulties"
   },
   {
     "id": 5,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "pay",
-    "kor": "지불하다",
-    "pos": "v."
+    "unit": "Vocabulary - Part 1",
+    "eng": "polite",
+    "kor": "예의 바른",
+    "pos": "adj.",
+    "englishMeaning": "having or showing good manners"
   },
   {
     "id": 6,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "bill",
-    "kor": "청구서, 고지서",
-    "pos": "n."
+    "unit": "Vocabulary - Part 1",
+    "eng": "scream",
+    "kor": "소리치다",
+    "pos": "v.",
+    "englishMeaning": "to make a very loud, high sound"
   },
   {
     "id": 7,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "dangerous",
-    "kor": "위험한",
-    "pos": "adj."
+    "unit": "Vocabulary - Part 1",
+    "eng": "patient",
+    "kor": "참을성 있는",
+    "pos": "adj.",
+    "englishMeaning": "able to stay calm when dealing with difficulties"
   },
   {
     "id": 8,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "stay up",
-    "kor": "(늦게까지) 안 자다",
-    "pos": "ph."
+    "unit": "Vocabulary - Part 1",
+    "eng": "alone",
+    "kor": "혼자",
+    "pos": "adj.",
+    "englishMeaning": "without anyone"
   },
   {
     "id": 9,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "pill",
-    "kor": "알약",
-    "pos": "n."
+    "unit": "Vocabulary - Part 1",
+    "eng": "bake",
+    "kor": "(빵, 과자 등을) 굽다",
+    "pos": "v.",
+    "englishMeaning": "to make food, such as bread and cake"
   },
   {
     "id": 10,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "password",
-    "kor": "비밀번호",
-    "pos": "n."
+    "unit": "Vocabulary - Part 1",
+    "eng": "treat",
+    "kor": "특별한 간식",
+    "pos": "n.",
+    "englishMeaning": "something that tastes good and is not eaten often"
   },
   {
     "id": 11,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "hurt",
-    "kor": "다치게 하다",
-    "pos": "v."
+    "unit": "Vocabulary - Part 2",
+    "eng": "deaf",
+    "kor": "귀가 먹은",
+    "pos": "adj.",
+    "englishMeaning": "not able to hear"
   },
   {
     "id": 12,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "gloves",
-    "kor": "장갑, 글러브",
-    "pos": "n."
+    "unit": "Vocabulary - Part 2",
+    "eng": "fair",
+    "kor": "공평한",
+    "pos": "adj.",
+    "englishMeaning": "right or reasonable"
   },
   {
     "id": 13,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "feed",
-    "kor": "먹을 것을 주다",
-    "pos": "v."
+    "unit": "Vocabulary - Part 2",
+    "eng": "allow",
+    "kor": "허락하다",
+    "pos": "v.",
+    "englishMeaning": "to permit someone to have or do something"
   },
   {
     "id": 14,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "pack",
-    "kor": "(짐을) 싸다",
-    "pos": "v."
+    "unit": "Vocabulary - Part 2",
+    "eng": "healthy",
+    "kor": "건강한",
+    "pos": "adj.",
+    "englishMeaning": "not sick or injured"
   },
   {
     "id": 15,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "serve",
-    "kor": "(식당 등에서 음식을) 제공하다",
-    "pos": "v."
+    "unit": "Vocabulary - Part 2",
+    "eng": "miss",
+    "kor": "그리워하다",
+    "pos": "v.",
+    "englishMeaning": "to feel the absence of someone or something"
   },
   {
     "id": 16,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "rush",
-    "kor": "급하게 움직이다, 서두르다",
-    "pos": "v."
+    "unit": "Vocabulary - Part 2",
+    "eng": "yell",
+    "kor": "소리를 지르다",
+    "pos": "v.",
+    "englishMeaning": "to say something very loudly"
   },
   {
     "id": 17,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "near",
-    "kor": "가까이에",
-    "pos": "prep."
+    "unit": "Vocabulary - Part 2",
+    "eng": "overnight",
+    "kor": "밤새, 밤새도록",
+    "pos": "adv.",
+    "englishMeaning": "for or during the entire night"
   },
   {
     "id": 18,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "respectful",
-    "kor": "공손한, 경의를 표하는",
-    "pos": "adj."
+    "unit": "Vocabulary - Part 2",
+    "eng": "disappear",
+    "kor": "사라지다",
+    "pos": "v.",
+    "englishMeaning": "to stop being seen"
   },
   {
     "id": 19,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "sleeve",
-    "kor": "소매",
-    "pos": "n."
+    "unit": "Vocabulary - Part 2",
+    "eng": "damage",
+    "kor": "손상되다",
+    "pos": "v.",
+    "englishMeaning": "to cause harm to something"
   },
   {
     "id": 20,
-    "unit": "Grammar Space 2 - Unit 8",
-    "eng": "take off",
-    "kor": "(옷 등을) 벗다",
-    "pos": "ph."
+    "unit": "Vocabulary - Part 2",
+    "eng": "mean",
+    "kor": "의미하다",
+    "pos": "v.",
+    "englishMeaning": "to express or represent something"
   },
   {
     "id": 21,
-    "unit": "Wonders 4.1 - Unit 2",
-    "eng": "beg",
-    "kor": "간청하다, 애원하다",
-    "pos": "v.",
-    "englishMeaning": "ask in a needy way",
-    "sampleSentence": "He begged his parents for a new video game."
+    "unit": "Vocabulary - Part 3",
+    "eng": "grouchy",
+    "kor": "불평이 많은",
+    "pos": "adj.",
+    "englishMeaning": "having a bad temper"
   },
   {
     "id": 22,
-    "unit": "Wonders 4.1 - Unit 2",
-    "eng": "challenge",
-    "kor": "도전",
-    "pos": "n.",
-    "englishMeaning": "something that is hard to do",
-    "sampleSentence": "Climbing Mount Everest is a huge challenge."
+    "unit": "Vocabulary - Part 3",
+    "eng": "probably",
+    "kor": "아마도",
+    "pos": "adv.",
+    "englishMeaning": "very likely"
   },
   {
     "id": 23,
-    "unit": "Wonders 4.1 - Unit 2",
-    "eng": "dangle",
-    "kor": "매달리다, 달랑거리다",
+    "unit": "Vocabulary - Part 3",
+    "eng": "tippy-toe",
+    "kor": "발끝으로 걷다",
     "pos": "v.",
-    "englishMeaning": "hang, especially with the risk of falling",
-    "sampleSentence": "The monkey reached out for the grapes dangling on the vine."
+    "englishMeaning": "to walk quietly on your toes"
   },
   {
     "id": 24,
-    "unit": "Wonders 4.1 - Unit 2",
-    "eng": "fool",
-    "kor": "속이다, 기만하다",
+    "unit": "Vocabulary - Part 3",
+    "eng": "sneak",
+    "kor": "살금살금 가다",
     "pos": "v.",
-    "englishMeaning": "trick",
-    "sampleSentence": "Don't let my brother fool you into believing his crazy stories."
+    "englishMeaning": "to move quietly and secretly"
   },
   {
     "id": 25,
-    "unit": "Wonders 4.1 - Unit 2",
-    "eng": "haughty",
-    "kor": "거만한, 오만한",
-    "pos": "adj.",
-    "englishMeaning": "arrogant; self-important",
-    "sampleSentence": "The haughty librarian said he was too busy to help me."
+    "unit": "Vocabulary - Part 3",
+    "eng": "twitch",
+    "kor": "씰룩거리다",
+    "pos": "v.",
+    "englishMeaning": "to make a slight, sudden movement"
   },
   {
     "id": 26,
-    "unit": "Wonders 4.1 - Unit 2",
-    "eng": "mind",
-    "kor": "주의하다, 꼭 ...하다",
-    "pos": "v.",
-    "englishMeaning": "pay attention to",
-    "sampleSentence": "You need to mind your manners at the fancy party."
+    "unit": "Vocabulary - Part 3",
+    "eng": "can opener",
+    "kor": "깡통 따개",
+    "pos": "n.",
+    "englishMeaning": "a device that is used to open cans"
   },
   {
     "id": 27,
-    "unit": "Wonders 4.1 - Unit 2",
-    "eng": "shoot out",
-    "kor": "...을 불쑥 내밀다, 튀어나오다",
-    "pos": "ph.",
-    "englishMeaning": "put out quickly",
-    "sampleSentence": "The frog's tongue shot out and caught the fly."
+    "unit": "Vocabulary - Part 3",
+    "eng": "snore",
+    "kor": "코를 골다",
+    "pos": "v.",
+    "englishMeaning": "to breathe noisily while sleeping"
+  },
+  {
+    "id": 28,
+    "unit": "Vocabulary - Part 3",
+    "eng": "grind",
+    "kor": "갈다",
+    "pos": "v.",
+    "englishMeaning": "to make a harsh noise by rubbing"
+  },
+  {
+    "id": 29,
+    "unit": "Vocabulary - Part 3",
+    "eng": "in common",
+    "kor": "공통으로",
+    "pos": "phr.",
+    "englishMeaning": "having shared interests or characteristics"
+  },
+  {
+    "id": 30,
+    "unit": "Vocabulary - Part 3",
+    "eng": "both",
+    "kor": "둘 다",
+    "pos": "conj.",
+    "englishMeaning": "two things or people"
   }
 ]
